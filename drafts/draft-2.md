@@ -1,10 +1,12 @@
+**Title page:** Euroleague Basketball's Response to NBA Europe / Rob [Surname] / [Faculty/Department], University of Stirling / SPSU813: Understanding Global Sport / [Instructor Name] / 8 December 2026
+
 # Euroleague Basketball's Response to NBA Europe
 
 European club basketball faces its most serious challenge since the 2000–01 split. In 2027, the NBA and FIBA plan to launch NBA Europe, a league that will compete directly with the EuroLeague, Europe's top club competition. This essay argues that Euroleague Basketball's response has largely failed: it rejected the NBA's offer, then copied the NBA's closed model. That response protects the 13 founding clubs in the short term but leaves the tensions of money and power unresolved and makes European basketball less fair. It first outlines the organisation's role and the controversy, then analyses and evaluates the response.
 
 ## The Role and Purpose of Euroleague Basketball
 
-Euroleague Basketball is a private, club-owned organisation that runs the EuroLeague and EuroCup independently of FIBA, the sport's governing body. It is a sporting body, but it cannot exist without also acting as a business. To host some of the best athletes in the world, it needs money to pay them, and it earns that money by selling high-level basketball. To stay sustainable while preserving European sporting tradition, the league guarantees 13 "shareholder" clubs, including FC Barcelona, Real Madrid, Panathinaikos and Bayern Munich, a permanent place. Clubs on one- to five-year wildcards and EuroCup qualifiers fill the remaining places (Euroleague Basketball, 2025).
+Euroleague Basketball is a private, club-owned organisation that runs the EuroLeague and EuroCup independently of FIBA, the sport's governing body. It is a sporting body, but it cannot exist without also acting as a business. To host some of the best athletes in the world, it needs money to pay them, and it earns that money by selling high-level basketball. To stay sustainable while preserving European sporting tradition, the league guarantees 13 "shareholder" clubs, including FC Barcelona, Real Madrid, Panathinaikos and Bayern Munich, a permanent place. Clubs on one- to five-year wildcards and EuroCup qualifiers fill the remaining places (Euroleague Basketball, n.d.).
 
 ## The Controversy: NBA Europe
 
@@ -40,17 +42,17 @@ Word count: 989 (including headings and in-text citations; excluding title and r
 
 Barkas, A. (2026, June 17). *EuroLeague founding teams to secure €30M each from €400M expansion*. Eurohoops. https://www.eurohoops.net/en/euroleague/1981503/euroleague-updates-on-franchises-and-expansion/
 
-Euroleague Basketball. (2025). *2025-26 EuroLeague and EuroCup season teams and calendar confirmed*. https://www.euroleaguebasketball.net/news/2025-26-euroleague-and-eurocup-season-teams-and-calendar-confirmed
+Euroleague Basketball. (n.d.). *2025-26 EuroLeague and EuroCup season teams and calendar confirmed*. https://www.euroleaguebasketball.net/news/2025-26-euroleague-and-eurocup-season-teams-and-calendar-confirmed
 
 Field Level Media. (2026, June 3). *NBA Europe closes in on 2027 launch despite EuroLeague uncertainty*. https://fieldlevelmedia.com/nba/nba-europe-closes-in-on-2027-launch-despite-euroleague-uncertainty/
 
-Marín, S. (2026, June 26). *Unprecedented Game of Thrones in European basketball*. Ara. https://en.ara.cat/sports/unprecedented-game-of-thrones-in-european-basketball_130_5780418.html
+Marín, S. (2026, June 26). Unprecedented Game of Thrones in European basketball. *Ara*. https://en.ara.cat/sports/unprecedented-game-of-thrones-in-european-basketball_130_5780418.html
 
 Miloradovic, N. (2026, October 29). *EuroLeague CEO Chus Bueno on NBA partnership: "Clubs are open to joining, but they all want in"*. Eurohoops. https://www.eurohoops.net/en/euroleague/2027935/euroleague-ceo-chus-bueno-on-nba-partnership-clubs-are-open-to-joining-but-they-all-want-in/
 
 Noll, R. G. (2003). The organization of sports leagues. *Oxford Review of Economic Policy, 19*(4), 530–551.
 
-Reuters. (2026, October 6). *Euroleague shareholders reject NBA Europe offer, door open for future talks*. Arab News. https://www.arabnews.pk/sport/euroleague-shareholders-reject-nba-europe-offer-door-open-for-future-talks-3003375
+Reuters. (2026, October 6). Euroleague shareholders reject NBA Europe offer, door open for future talks. *Arab News*. https://www.arabnews.pk/sport/euroleague-shareholders-reject-nba-europe-offer-door-open-for-future-talks-3003375
 
 Sportcal Editorial Team. (2026, June 23). *Real Madrid commit to EuroLeague despite NBA Europe pursuit*. Sportcal. https://www.sportcal.com/newsletters/real-madrid-commit-to-euroleague-despite-nba-europe-pursuit
 
