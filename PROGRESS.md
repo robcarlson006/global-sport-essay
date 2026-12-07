@@ -11,8 +11,8 @@ Deadline: **8 Dec 2026, 11:59 am** (check am/pm on the VLE). Limit: 1,000 words.
 - [x] Research essay structure (PEEL, topic-sentences-first, reverse outlining)
 - [x] Outline with word budget per section
 - [x] Thesis decided (free write 5: response handled badly; copied the NBA model)
-- [ ] Add 1–2 scholarly sources (open vs closed league model)
-- [ ] Fix all [CHECK] items in `sources.md`
+- [x] Add scholarly sources: Noll (2003), Szymanski & Ross (2001), Szymanski & Valletti (2005)
+- [x] Verify authors/dates for cited sources (see `drafts/draft-2-edit-notes.md`)
 - [x] Draft: Role and purpose (~110)
 - [x] Draft: The controversy (~200)
 - [x] Draft: The response, 2 paragraphs (~300)
@@ -20,10 +20,10 @@ Deadline: **8 Dec 2026, 11:59 am** (check am/pm on the VLE). Limit: 1,000 words.
 - [x] Draft: Conclusion (~80)
 - [x] Draft: Introduction (~100)
 - [x] Draft 1 complete (`drafts/draft-1.md`, ~1,850 words, over limit)
-- [ ] Draft 2: cut to ≤1,000, fix facts, add citations, academic tone
+- [x] Draft 2: cut to 990 words, facts fixed, 13 APA references, academic tone, active voice (`drafts/draft-2.md`, edited with Claude)
 - [ ] Reverse-outline check (topic sentences read as an argument)
-- [ ] Word count ≤ 1,000, stated at end
-- [ ] APA 7th reference list
+- [x] Word count ≤ 1,000, stated at end (990)
+- [x] APA 7th reference list
 - [ ] Submit
 
 ## Log
@@ -39,3 +39,4 @@ Deadline: **8 Dec 2026, 11:59 am** (check am/pm on the VLE). Limit: 1,000 words.
 - Checked news: six new EuroLeague franchises (Valencia, Paris, Dubai, Roma, Hapoel Tel Aviv, PAOK) are reported but still awaiting a board vote. Use "reportedly".
 - Wrote full first draft in the writing doc, answering the PEEL question prompts (10:00–10:55).
 - Draft 1 saved: ~1,850 words, roughly double the limit. Feedback: repetition, some factual errors (relegation, theory paragraph, team numbers), no citations yet, informal tone, Power paragraph missing.
+- Draft 2 (edited with Claude at my request): cut ~1,850 → 990 words, corrected facts, added 13 APA references, removed first person, active voice. See `drafts/draft-2-edit-notes.md`.
