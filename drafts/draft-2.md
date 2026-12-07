@@ -14,7 +14,7 @@ In 2026, the NBA and FIBA confirmed plans for NBA Europe, a 16-team league with 
 
 Promotion and relegation make every game matter for fans but make heavy investment risky: an owner whose club might drop out of the top league may never see a return. NBA owners, by contrast, spend billions on arenas and the restaurants and bars around them, even when their teams lose, because their place in the league never changes. NBA Europe offers European clubs exactly this security.
 
-The controversy centres on three linked tensions: money, power and fairness. Beyond money, power is at stake because the 13 shareholder clubs own the EuroLeague; joining NBA Europe would hand control to the NBA and FIBA. European basketball has faced this before: the top clubs split in 2000–01 before reuniting a year later (Windhorst, 2026). Fairness is at stake because the two models reward different things. In North America's closed leagues, entry is rare and requires incumbent teams' approval (Szymanski & Valletti, 2005). Open European leagues let new teams rise through promotion, limiting the dominance of a few wealthy clubs (Szymanski & Ross, 2001), a system Noll (2003) judges superior.
+The controversy centres on three linked tensions: money, power and fairness. Beyond money, power is at stake because the 13 shareholder clubs own the EuroLeague; joining NBA Europe would hand control to the NBA and FIBA. European basketball has faced this before: the top clubs split in 2000–01 before reuniting a year later (Windhorst, 2026). Fairness is at stake because the two models reward different things. In North America's closed leagues, entry is rare and requires incumbent teams' approval, whereas open European leagues let any club rise on merit (Szymanski & Valletti, 2010). Noll (2003) judges the open system superior.
 
 ## Euroleague Basketball's Response
 
@@ -36,7 +36,7 @@ Fairness has worsened. Smaller clubs can still earn a place in either league, bu
 
 In conclusion, Euroleague Basketball has responded to the NBA Europe challenge actively, but not effectively. By uniting behind a closed system, it kept legacy clubs that might otherwise have joined the NBA. Yet the conflict is far from over, and clubs outside the elite have only lost. The open system is essentially dead, and with it the meritocracy that defines European sport. In response to the NBA, the EuroLeague became its own worst enemy. The real question is whether it can stay united, or whether American dominance will spread across Europe.
 
-Word count: 989 (including headings and in-text citations; excluding title and references)
+Word count: 979 (including headings and in-text citations; excluding title and references)
 
 ## References
 
@@ -52,15 +52,13 @@ Marín, S. (2026, June 26). Unprecedented Game of Thrones in European basketball
 
 Miloradovic, N. (2026, October 29). *EuroLeague CEO Chus Bueno on NBA partnership: "Clubs are open to joining, but they all want in"*. Eurohoops. https://www.eurohoops.net/en/euroleague/2027935/euroleague-ceo-chus-bueno-on-nba-partnership-clubs-are-open-to-joining-but-they-all-want-in/
 
-Noll, R. G. (2003). The organization of sports leagues. *Oxford Review of Economic Policy, 19*(4), 530–551.
+Noll, R. G. (2003). The organization of sports leagues. *Oxford Review of Economic Policy, 19*(4), 530–551. https://doi.org/10.1093/oxrep/19.4.530
 
 Reuters. (2026, October 6). Euroleague shareholders reject NBA Europe offer, door open for future talks. *Arab News*. https://www.arabnews.pk/sport/euroleague-shareholders-reject-nba-europe-offer-door-open-for-future-talks-3003375
 
 Sportcal Editorial Team. (2026, June 23). *Real Madrid commit to EuroLeague despite NBA Europe pursuit*. Sportcal. https://www.sportcal.com/newsletters/real-madrid-commit-to-euroleague-despite-nba-europe-pursuit
 
-Szymanski, S., & Ross, S. (2001). Promotion and relegation. *World Economics, 2*(2), 179–189.
-
-Szymanski, S., & Valletti, T. (2005). Promotion and relegation in sporting contests. *Rivista di Politica Economica, 95*(3), 3–39.
+Szymanski, S., & Valletti, T. M. (2010). Promotion and relegation in sporting contests. In S. Szymanski, *The comparative economics of sport* (pp. 198–228). Palgrave Macmillan. https://doi.org/10.1057/9780230274273_6
 
 Windhorst, B. (2026, October 6). *Sources: EuroLeague teams reject offer to merge into NBA Europe*. ESPN. https://www.espn.com/nba/story/_/id/50121620/sources-euroleague-teams-reject-offer-merge-nba-europe
 
