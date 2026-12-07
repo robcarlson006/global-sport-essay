@@ -18,7 +18,7 @@ Every body paragraph follows the same four-part structure, PEEL:
 
 | Step | What it does | Example from this essay |
 |---|---|---|
-| **P**oint | Topic sentence: the one claim the paragraph makes | "Euroleague Basketball's second response has been to adopt the very franchise model it claims to be defending European basketball against." |
+| **P**oint | Topic sentence: the one claim the paragraph makes | One clear claim, e.g. that EuroLeague copied the NBA's franchise model |
 | **E**vidence | A cited fact that supports the point | 13 shareholders become permanent franchises for free; league expands to 24 teams with 21 permanent spots |
 | **E**xplain / Evaluate | Why it matters: who gains, who loses (the critical part) | If both leagues are closed, clubs will simply choose the richer one |
 | **L**ink | Connects back to the question or on to the next paragraph | "This raises the question of how far any tension has been resolved." |
@@ -28,7 +28,7 @@ Every body paragraph follows the same four-part structure, PEEL:
 1. Free-write to find what I actually think (`freewrites/`).
 2. Collect sources and facts (`sources.md`).
 3. Fix a one-sentence thesis.
-4. Plan one topic sentence (the P) per paragraph (`plan/outline.md`).
+4. Write one topic sentence (the P) per paragraph.
 5. Fill each paragraph with Evidence, Explain, Link.
 6. Write the conclusion, then the introduction last.
 7. Reverse-outline check: read only the first sentence of every paragraph in order. If they read as a clear argument, the structure works.
@@ -51,10 +51,10 @@ Each analysis paragraph is judged through three lenses: **money**, **power** and
 
 - `freewrites/` – my own unedited free writes and notes, in date order
 - `sources.md` – sources log (APA 7th draft references, facts, gaps)
-- `plan/outline.md` – thesis, word budget and topic sentences
+- `plan/outline.md` – thesis and evaluation lenses
 - `essay.md` – the essay itself, committed at each draft stage
 - `PROGRESS.md` – dated log of what was done at each stage
 
 ## Use of AI
 
-I used Claude (Anthropic) to research essay-structure methods, gather and organise news sources, and draft a planning outline with suggested topic sentences (`plan/outline.md`). The free writes, the argument, and the essay prose are my own.
+I used Claude (Anthropic) to research essay-structure methods, gather and organise news sources, and draft a planning outline (`plan/outline.md`). The free writes, the argument, and the essay prose are my own.
