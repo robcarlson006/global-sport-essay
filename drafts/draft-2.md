@@ -1,4 +1,4 @@
-**Title page:** Euroleague Basketball's Response to NBA Europe / Rob [Surname] / [Faculty/Department], University of Stirling / SPSU813: Understanding Global Sport / [Instructor Name] / 8 December 2026
+**Title page:** Euroleague Basketball's Response to NBA Europe / Robert McIlwrick Carlson / Faculty of Health Sciences and Sport, University of Stirling / SPSU813: Understanding Global Sport / [Instructor Name] / 8 December 2026
 
 # Euroleague Basketball's Response to NBA Europe
 
