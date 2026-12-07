@@ -13,12 +13,14 @@ Deadline: **8 Dec 2026, 11:59 am** (check am/pm on the VLE). Limit: 1,000 words.
 - [x] Thesis decided (free write 5: response handled badly; copied the NBA model)
 - [ ] Add 1–2 scholarly sources (open vs closed league model)
 - [ ] Fix all [CHECK] items in `sources.md`
-- [ ] Draft: Role and purpose (~110)
-- [ ] Draft: The controversy (~200)
-- [ ] Draft: The response, 2 paragraphs (~300)
-- [ ] Draft: Evaluation (~160)
-- [ ] Draft: Conclusion (~80)
-- [ ] Draft: Introduction (~100), written last
+- [x] Draft: Role and purpose (~110)
+- [x] Draft: The controversy (~200)
+- [x] Draft: The response, 2 paragraphs (~300)
+- [x] Draft: Evaluation (~160)
+- [x] Draft: Conclusion (~80)
+- [x] Draft: Introduction (~100)
+- [x] Draft 1 complete (`drafts/draft-1.md`, ~1,850 words, over limit)
+- [ ] Draft 2: cut to ≤1,000, fix facts, add citations, academic tone
 - [ ] Reverse-outline check (topic sentences read as an argument)
 - [ ] Word count ≤ 1,000, stated at end
 - [ ] APA 7th reference list
@@ -35,3 +37,5 @@ Deadline: **8 Dec 2026, 11:59 am** (check am/pm on the VLE). Limit: 1,000 words.
 - Decided thesis: Euroleague's response has largely failed. Rejected the NBA, then copied its closed franchise model (free write 5).
 - Set up the drafting template.
 - Checked news: six new EuroLeague franchises (Valencia, Paris, Dubai, Roma, Hapoel Tel Aviv, PAOK) are reported but still awaiting a board vote. Use "reportedly".
+- Wrote full first draft in the writing doc, answering the PEEL question prompts (10:00–10:55).
+- Draft 1 saved: ~1,850 words, roughly double the limit. Feedback: repetition, some factual errors (relegation, theory paragraph, team numbers), no citations yet, informal tone, Power paragraph missing.
