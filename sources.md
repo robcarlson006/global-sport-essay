@@ -2,7 +2,7 @@
 
 ## Final reference list (verified 7 Dec 2026)
 
-These are the 12 sources cited in the submitted essay (`essay.md`, `final/`). Each has a working link, and each author and date was checked on the page itself.
+These are the 13 sources cited in the submitted essay (`essay.md`, `final/`). Each has a working link, and each author and date was checked on the page itself.
 
 | Reference (APA 7th) | What it supports in the essay |
 |---|---|
