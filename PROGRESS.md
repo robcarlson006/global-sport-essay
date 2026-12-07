@@ -1,6 +1,6 @@
 # Progress log
 
-Deadline: **8 Dec 2026, 11:59 am** (check am/pm on the VLE). Limit: 1,000 words.
+Deadline: **8 Dec 2026, 11:59** (check am/pm on Canvas). Limit: 1,000 words.
 
 ## Checklist
 
@@ -11,7 +11,7 @@ Deadline: **8 Dec 2026, 11:59 am** (check am/pm on the VLE). Limit: 1,000 words.
 - [x] Research essay structure (PEEL, topic-sentences-first, reverse outlining)
 - [x] Outline with word budget per section
 - [x] Thesis decided (free write 5: response handled badly; copied the NBA model)
-- [x] Add scholarly sources: Noll (2003), Szymanski & Ross (2001), Szymanski & Valletti (2005)
+- [x] Add scholarly sources: Noll (2003), Szymanski & Valletti (2010), Bourdas et al. (2026)
 - [x] Verify authors/dates for cited sources (see `drafts/draft-2-edit-notes.md`)
 - [x] Draft: Role and purpose (~110)
 - [x] Draft: The controversy (~200)
@@ -20,12 +20,13 @@ Deadline: **8 Dec 2026, 11:59 am** (check am/pm on the VLE). Limit: 1,000 words.
 - [x] Draft: Conclusion (~80)
 - [x] Draft: Introduction (~100)
 - [x] Draft 1 complete (`drafts/draft-1.md`, ~1,850 words, over limit)
-- [x] Draft 2: cut to 990 words, facts fixed, 13 APA references, academic tone, active voice (`drafts/draft-2.md`, edited with Claude)
+- [x] Draft 2: cut to the limit, facts fixed, APA references, academic tone, active voice (`drafts/draft-2.md`, edited with Claude)
 - [x] Reverse-outline check (topic sentences read as an argument)
 - [x] APA 7 formatting checked; Word and PDF built (`final/`)
 - [x] Every reference linked (DOI or URL)
-- [x] Word count ≤ 1,000, stated at end (990)
-- [x] APA 7th reference list
+- [x] Word count ≤ 1,000, stated at end (979)
+- [x] APA 7th reference list (12 sources, all linked; see `sources.md`)
+- [x] Repo tidy: README, sources, essay.md, final files all up to date
 - [ ] Submit
 
 ## Log
@@ -43,3 +44,4 @@ Deadline: **8 Dec 2026, 11:59 am** (check am/pm on the VLE). Limit: 1,000 words.
 - Draft 1 saved: ~1,850 words, roughly double the limit. Feedback: repetition, some factual errors (relegation, theory paragraph, team numbers), no citations yet, informal tone, Power paragraph missing.
 - Draft 2 (edited with Claude at my request): cut ~1,850 → 990 words, corrected facts, added 13 APA references, removed first person, active voice. See `drafts/draft-2-edit-notes.md`.
 - APA checks, final Word/PDF (Calibri 12, double-spaced), Bourdas et al. (2026) added, all references linked. Final: 979 words, 12 references.
+- Repo checked end to end: final reference list with what each source supports added to `sources.md`, README word counts updated, all files consistent with `final/`.
