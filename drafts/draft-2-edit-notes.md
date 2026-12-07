@@ -1,6 +1,6 @@
 # Draft 2: what changed and why (7 Dec 2026)
 
-Draft 2 was edited by Claude (AI) from my Draft 1, at my request, keeping my wording wherever possible. Draft 1 (`draft-1.md`) is my unedited writing.
+Draft 1 (`draft-1.md`) is my own writing. For Draft 2, I used Claude to help edit, correct grammar, fact-check claims and add APA citations, keeping my wording wherever possible.
 
 **Word count:** ~1,850 → 990 (including headings and in-text citations; title and references excluded).
 

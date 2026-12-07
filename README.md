@@ -57,4 +57,4 @@ Each analysis paragraph is judged through three lenses: **money**, **power** and
 
 ## Use of AI
 
-I used Claude (Anthropic) to research essay-structure methods, gather and organise news sources, and draft a planning outline (`plan/outline.md`). The free writes, the argument, and the essay prose are my own.
+Draft 1 is my own writing. For Draft 2, I used Claude (Anthropic) to help edit, correct grammar, fact-check claims and add APA citations. The topic, argument and analysis are my own. Claude also helped research essay-structure methods and organise sources during planning.
