@@ -2,7 +2,7 @@
 
 # Euroleague Basketball's Response to NBA Europe
 
-European club basketball faces its most serious challenge since the 2000–01 split. In 2027, the NBA and FIBA plan to launch NBA Europe, a league that will compete directly with the EuroLeague, Europe's top club competition. This essay argues that Euroleague Basketball's response has largely failed: it rejected the NBA's offer, then copied the NBA's closed model. That response protects the 13 founding clubs in the short term but leaves the tensions of money and power unresolved and makes European basketball less fair. It first outlines the organisation's role and the controversy, then analyses and evaluates the response.
+European club basketball faces its most serious challenge since the 2000–01 split. In 2027, the NBA and FIBA plan to launch NBA Europe, a league that will compete directly with the EuroLeague, Europe's top club competition. This essay argues that Euroleague Basketball's response has largely failed: it rejected the NBA's offer, then copied the NBA's closed model. That response protects the 13 founding clubs in the short term but leaves the tensions of money and power unresolved and makes European basketball less fair. It outlines the organisation and the controversy, then evaluates the response.
 
 ## The Role and Purpose of Euroleague Basketball
 
@@ -26,11 +26,11 @@ With both leagues closed, the EuroLeague's main advantage is legacy: Barcelona, 
 
 ## Evaluation: How Far Have the Tensions Been Resolved?
 
-Overall, the response has largely failed to resolve these tensions and has deepened one of them. The money tension remains open. Revenue sharing could make the league sustainable, but that question remains unanswered while most clubs struggle financially. If NBA Europe succeeds, the EuroLeague's future, and any chance of a merger, will come into question.
+Overall, the response has largely failed to resolve these tensions and has deepened one of them. The money tension remains open. Revenue sharing could make the league sustainable, but that question remains unanswered while most clubs struggle financially. If NBA Europe succeeds, the EuroLeague's future will come into question.
 
 Admittedly, the EuroLeague has stood united. Turning down billions is difficult, and all 13 shareholders signed 10-year licences with a reported €10 million exit penalty (Marín, 2026; Sportcal Editorial Team, 2026). The power tension, however, remains unresolved, because NBA Europe will launch regardless (Windhorst, 2026).
 
-Fairness has worsened. Smaller clubs can still earn a place in either league, but whichever league wins, they lose out: each offers fewer places, and money and talent will flock to the permanent teams. By staying united, the EuroLeague became the very thing it feared, a closed league. It is therefore hard to see the EuroLeague beating the NBA at its own game.
+Fairness has worsened. Smaller clubs can still earn a place in either league, but whichever league wins, they lose out: each offers fewer places, and money and talent will flock to the permanent teams, widening what Bourdas et al. (2026) call a "meritocracy gap". By staying united, the EuroLeague became the very thing it feared, a closed league. It is therefore hard to see the EuroLeague beating the NBA at its own game.
 
 ## Conclusion
 
@@ -41,6 +41,8 @@ Word count: 989 (including headings and in-text citations; excluding title and r
 ## References
 
 Barkas, A. (2026, June 17). *EuroLeague founding teams to secure €30M each from €400M expansion*. Eurohoops. https://www.eurohoops.net/en/euroleague/1981503/euroleague-updates-on-franchises-and-expansion/
+
+Bourdas, D. I., Bakirtzoglou, P., Travlos, A. K., & Theos, A. (2026). Integration without decoupling? Hybrid governance and systemic equity in the proposed NBA–FIBA European League. *Frontiers in Sports and Active Living, 8*, Article 1841860. https://doi.org/10.3389/fspor.2026.1841860
 
 Euroleague Basketball. (n.d.). *2025-26 EuroLeague and EuroCup season teams and calendar confirmed*. https://www.euroleaguebasketball.net/news/2025-26-euroleague-and-eurocup-season-teams-and-calendar-confirmed
 
