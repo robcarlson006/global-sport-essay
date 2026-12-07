@@ -21,7 +21,9 @@ Deadline: **8 Dec 2026, 11:59 am** (check am/pm on the VLE). Limit: 1,000 words.
 - [x] Draft: Introduction (~100)
 - [x] Draft 1 complete (`drafts/draft-1.md`, ~1,850 words, over limit)
 - [x] Draft 2: cut to 990 words, facts fixed, 13 APA references, academic tone, active voice (`drafts/draft-2.md`, edited with Claude)
-- [ ] Reverse-outline check (topic sentences read as an argument)
+- [x] Reverse-outline check (topic sentences read as an argument)
+- [x] APA 7 formatting checked; Word and PDF built (`final/`)
+- [x] Every reference linked (DOI or URL)
 - [x] Word count ≤ 1,000, stated at end (990)
 - [x] APA 7th reference list
 - [ ] Submit
@@ -40,3 +42,4 @@ Deadline: **8 Dec 2026, 11:59 am** (check am/pm on the VLE). Limit: 1,000 words.
 - Wrote full first draft in the writing doc, answering the PEEL question prompts (10:00–10:55).
 - Draft 1 saved: ~1,850 words, roughly double the limit. Feedback: repetition, some factual errors (relegation, theory paragraph, team numbers), no citations yet, informal tone, Power paragraph missing.
 - Draft 2 (edited with Claude at my request): cut ~1,850 → 990 words, corrected facts, added 13 APA references, removed first person, active voice. See `drafts/draft-2-edit-notes.md`.
+- APA checks, final Word/PDF (Calibri 12, double-spaced), Bourdas et al. (2026) added, all references linked. Final: 979 words, 12 references.

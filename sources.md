@@ -1,3 +1,5 @@
+> Research log from planning (15 Nov 2026). The final, verified reference list is at the end of `essay.md`.
+
 # Sources log (APA 7th)
 
 Topic (working): EuroLeague Basketball vs NBA Europe. Organisation = EuroLeague Basketball. Tension: money, power, fairness (closed/franchise model vs open/merit model).

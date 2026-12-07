@@ -10,7 +10,7 @@ Current status and the step-by-step log are in [PROGRESS.md](PROGRESS.md).
 
 **Topic:** Euroleague Basketball's response to the NBA and FIBA's plan for NBA Europe (launching 2027).
 
-**Argument (thesis):** Euroleague Basketball's response has been largely unsuccessful. It rejected the NBA's merger offer but then adopted the same closed franchise model. That protects its 13 founding clubs in the short term, but leaves the tensions of money and power unresolved and makes European basketball less fair.
+**Argument (thesis):** Euroleague Basketball's response has largely failed. It rejected the NBA's merger offer but then adopted the same closed franchise model. That protects its 13 founding clubs in the short term, but leaves the tensions of money and power unresolved and makes European basketball less fair.
 
 ## How the essay is written: the PEEL method
 
@@ -52,7 +52,9 @@ Each analysis paragraph is judged through three lenses: **money**, **power** and
 - `freewrites/` – my own unedited free writes and notes, in date order
 - `sources.md` – sources log (APA 7th draft references, facts, gaps)
 - `plan/outline.md` – thesis and evaluation lenses
-- `essay.md` – the essay itself, committed at each draft stage
+- `drafts/` – Draft 1 (my unedited writing), Draft 2 and notes on what changed
+- `essay.md` – the final essay text
+- `final/` – the APA-formatted Word and PDF files for submission
 - `PROGRESS.md` – dated log of what was done at each stage
 
 ## Use of AI
